@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This project performs an in-depth **Explatory Data Analysis (EDA)** on 911 emergency call data using Python.
+This project performs an in-depth **Exploratory Data Analysis (EDA)** on 911 emergency call data using Python.
 
 The goal is to uncover **patterns, trends, and operational insights** from emergency calls based on:
 - Time (hour, day, month)
